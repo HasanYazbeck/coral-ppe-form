@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "coral-ppe-form-client-side-solution",
+    "id": "df3cb1d3-e7b6-4b09-9f8a-db91e9747481",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "coral-ppe-form description"
+      },
+      "longDescription": {
+        "default": "coral-ppe-form description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "coral-ppe-form Feature",
+        "description": "The feature that activates elements of the coral-ppe-form solution.",
+        "id": "af8029cc-49cd-482d-82b8-2ade99502096",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/coral-ppe-form.sppkg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "coral-ppe-form-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/coralPpeForm/CoralPpeFormWebPart.js",
+          "manifest": "./src/webparts/coralPpeForm/CoralPpeFormWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CoralPpeFormWebPartStrings": "lib/webparts/coralPpeForm/loc/{locale}.js",
+    "PropertyControlStrings": "node_modules/@pnp/spfx-property-controls/lib/loc/{locale}.js"
+  }
+}

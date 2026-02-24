@@ -1,0 +1,6 @@
+{
+  "extends": "./node_modules/@microsoft/spfx-web-build-rig/profiles/default/tsconfig-base.json",
+  "compilerOptions": {
+        "lib": ["ES2015" , "es6", "es5", "dom", "es2015.collection", "es2015.promise","es2017","es2019"]
+  }
+}

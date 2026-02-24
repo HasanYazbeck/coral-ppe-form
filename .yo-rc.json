@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "coral-ppe-form",
+    "libraryId": "df3cb1d3-e7b6-4b09-9f8a-db91e9747481",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "coral-ppe-form",
+    "solutionShortDescription": "coral-ppe-form description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

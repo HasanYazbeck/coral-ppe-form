@@ -1,0 +1,245 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+:global([data-export-mode='true']) {
+  font-size: 12px; // base; tweak to 11px or 13px if you prefer
+}
+
+// Fluent UI targeted tweaks for export
+:global([data-export-mode='true']) {
+
+  .ms-Label,
+  .ms-TextField,
+  .ms-TextField label,
+  .ms-ComboBox,
+  .ms-Checkbox,
+  .ms-MessageBar-content,
+  .ms-DetailsRow,
+  .ms-DetailsRow-cell,
+  .ms-DetailsHeader-cellTitle {
+    font-size: 12px !important;
+    line-height: 1.25;
+  }
+
+  // Compact the DetailsList rows a bit to match smaller font
+  .ms-DetailsRow {
+    min-height: 28px; // default ~36px; reduce carefully
+  }
+
+  .ms-DetailsHeader {
+    min-height: 28px;
+  }
+}
+
+.ppeForm {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link); // note: CSS Custom Properties support is limited to modern browsers only
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered); // note: CSS Custom Properties support is limited to modern browsers only
+    }
+  }
+}
+
+.formField {
+  margin-bottom: 16px;
+  /* Adjust spacing as needed */
+}
+
+.loadingContainer {
+  text-align: center;
+  padding: 20px;
+}
+
+.loadingExtras {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.utensilIcon {
+  width: 40px;
+  height: 40px;
+  fill: var(--themePrimary, #0078d4);
+  animation: utensil-rotate 1.6s linear infinite;
+}
+
+.loadingSubtext {
+  font-size: 0.95rem;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+@keyframes utensil-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.mt10 {
+  margin-top: 10px !important;
+}
+
+.formHeader {
+  display: flex;
+  align-items: center;
+  align-content: center;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.formLogo {
+  height: 48px;
+  width: auto;
+}
+
+.formTitle {
+  font-size: 1.5rem;
+  font-weight: 450;
+  color: var(--bodyText);
+  text-align: center;
+  margin: 0;
+}
+
+.justifyItemsCenter {
+  justify-items: center !important;
+}
+
+/* Center text in Fluent UI DetailsList headers when applied to the DetailsList */
+.detailsListHeaderCenter {
+
+  /* Targets the header cell wrapper */
+  .ms-DetailsHeader-cell {
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* Targets the header name label */
+  .ms-DetailsHeader-cellName {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.ppeFormBackground {
+  // background-color: #e1e1e0c2 !important;
+  background-color: white !important;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.detailsCell {
+  padding: 8px 10px;
+  background: #efefef;
+  /* slightly lighter grey for details area */
+  border-radius: 2px;
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.sizeGroup {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.sizeBox {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 6px;
+  border-radius: 4px;
+  min-width: 90px;
+}
+
+.tableSecondaryBg {
+  background: #e6e6e6;
+  /* main grey used for Brand/Required/Qty cells to match image */
+  padding: 6px 8px;
+  border-radius: 2px;
+}
+
+.columnGrey {
+  background: #e6e6e6;
+  /* same grey as tableSecondaryBg */
+  padding: 6px 8px;
+  border-radius: 2px;
+}
+
+.comboCell {
+  display: flex;
+  align-items: center;
+  padding: 6px;
+}
+
+.requestReasonRow {
+  display: flex;
+  flex-wrap: wrap; // allow wrapping on narrow screens
+  align-items: center;
+  justify-content: space-between;
+}
+
+.requestReasonLabel {
+  color: #000;
+  font-weight: 500;
+  // desktop/tablet: inline with controls
+  flex: 0 0 auto;
+  margin-right: 8px;
+}
+
+.requestReasonField {
+  // desktop/tablet: ~1/3 width but can grow
+  flex: 0 1 360px;
+  min-width: 240px;
+  max-width: 100%;
+}
+
+@media (max-width: 576px) {
+  .requestReasonLabel {
+    // mobile: put label on its own line
+    flex: 0 0 100%;
+    margin: 0 0 4px 0;
+  }
+
+  .requestReasonField {
+    // mobile: full width input
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+}
